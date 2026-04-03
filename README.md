@@ -1,0 +1,2 @@
+# csgo
+luas-cfgs
